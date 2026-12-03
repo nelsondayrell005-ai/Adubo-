@@ -5,8 +5,8 @@ description = "Controle de adubação orgânica"
 requires-python = ">=3.10"
 dependencies = ["flet>=1.0,<2"]
 
-[tool.flet]
-org = "br.com.exemplo"
+[tool.flet.app]
+path = "src"
 product = "Adubação Orgânica"
 
 [dependency-groups]
